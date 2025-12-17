@@ -4,7 +4,7 @@ Systems and planets are based on lore as closely as possible and supplemented wi
 
 Current setup uses distance based settings to automatically plot the systems on the map. It previously used fixed neighbours, distances, and angles but this caused issues/bugs beyond 3-4 custom systems where they would be placed outside of the viewable galaxy area.
 
-Original fixed design:
+Original fixed design (with lanes):
 <img width="1207" height="1082" alt="image" src="https://github.com/user-attachments/assets/dcb097d1-2860-4701-b368-952859ada001" />
 
 ***
