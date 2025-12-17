@@ -5,6 +5,7 @@ Weyland start planet
 
 # Barnard's Star
 ## Koryo
+(Not lore accurate)
 Yutani habitat start
 
 ## Oryza
@@ -18,6 +19,7 @@ Agricultural planet
 
 
 ## Persephone
+(Not lore accurate)
 Seegson habitat start
 
 
