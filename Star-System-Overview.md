@@ -1,3 +1,14 @@
+A custom star system was created to facilitate the lore elements of this mod. This is setup in "[common/solar_system_initializers/MUTHUR_initializers.txt](https://github.com/TheSlavMan/MUTHUR/tree/main/MUTHUR_Alien_Project/common/solar_system_initializers)".
+
+Systems and planets are based on lore as closely as possible and supplemented with real life astronomical data. For reference: https://map.fantasymaps.org/alien/
+
+Current setup uses distance based settings to automatically plot the systems on the map. It previously used fixed neighbours, distances, and angles but this caused issues/bugs beyond 3-4 custom systems where they would be placed outside of the viewable galaxy area.
+
+Original fixed design:
+<img width="1207" height="1282" alt="image" src="https://github.com/user-attachments/assets/dcb097d1-2860-4701-b368-952859ada001" />
+
+***
+
 # Sol System
 ## Earth
 Weyland start planet
